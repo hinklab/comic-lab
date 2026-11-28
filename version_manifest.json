@@ -1,8 +1,8 @@
 {
   "app_name": "Comic-Lab Studio",
-  "latest_version": "1.1.1",
-  "release_date": "2026-11-12",
-  "download_url": "https://github.com/hinklab/comic-lab/releases/download/v1.1.1/ComicLab_Setup_v1.1.1.exe",
-  "changelog": "Comic-Lab Studio v1.1.1 (Deep Bubble Cleaning & Zero-Bleed): Pufak ichidagi inglizcha harf va so'z qoldiqlari 100% yo'qotildi. Tish-tish va rangli pufaklar organik kontur bilan aniqlanadi. Pufak tashqarisidagi rasm va hoshiyalar mutlaqo daxlsiz saqlanadi (Zero-Bleed).",
+  "latest_version": "1.1.2",
+  "release_date": "2026-11-28",
+  "download_url": "https://github.com/hinklab/comic-lab/releases/download/v1.1.2/ComicLab_Setup_v1.1.2.exe",
+  "changelog": "Comic-Lab Studio v1.1.2: Tarjima asl harflash registriga moslashadi (aralash harfli komikslar endi KATTA harfga majburan o'girilmaydi, ismlar lug'atdan). Matn o'lchami asl harf balandligiga to'g'ri moslandi. Tozalash: logotip va mualliflar ismlari o'chmaydi, oval pufak ramkasi va sariq/gradientli izoh qutilari buzilmaydi, ramka qalinlashmaydi, harf izlari qolmaydi. Qora fondagi oq yozuv tarjimasi oq rangda chiqadi. Qo'shtirnoqlar asl matnga mos saqlanadi.",
   "min_supported_version": "1.0.0"
 }
